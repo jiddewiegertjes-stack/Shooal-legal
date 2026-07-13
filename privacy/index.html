@@ -208,15 +208,16 @@
     </div>
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: June 24, 2026</p>
+    <p class="updated">Last updated: July 13, 2026</p>
   </header>
 
   <div class="summary">
     <h2>In short</h2>
     <ul>
       <li>Shooal is a personal dive-logging journal. You sign in, log the marine life you spot, and appear on a leaderboard.</li>
-      <li>We collect your email (or Apple sign-in), your username, the content you create, a few optional onboarding answers, and anonymous usage analytics.</li>
-      <li>We never sell your data. You can delete your account and all its data at any time from inside the app.</li>
+      <li>We collect your email (or Apple sign-in), your username, the content you create — including any photos you choose to add to your sightings — a few optional onboarding answers, and anonymous usage analytics.</li>
+      <li>If you use Shooal ID, the photo you submit is analysed by an AI provider to identify the species, and is not kept by us afterwards.</li>
+      <li>We never sell your data. You can delete your account and all its data — including your photos — at any time from inside the app.</li>
       <li>You can turn usage analytics off in <em>Settings → Privacy</em>.</li>
     </ul>
   </div>
@@ -239,19 +240,24 @@
           <tr><td>Account</td><td>Your email address (for a one-time sign-in code) or your Apple sign-in identifier if you use Sign in with Apple.</td></tr>
           <tr><td>Profile</td><td>The username you choose, shown on the leaderboard.</td></tr>
           <tr><td>Your content</td><td>The species you log, your favourites/wishlist, your planned trips ("journeys"), and any species requests you submit.</td></tr>
+          <tr><td>Sighting photos</td><td>Photos you choose to add to a sighting. They are stored securely in our cloud storage so they sync across your devices. Only you can access your photos — they are never shown to other users.</td></tr>
+          <tr><td>Shooal ID scans</td><td>When you use the Shooal ID feature, the photo you submit is sent to our AI provider to identify the species. The scan photo itself is not stored by us; we only keep a usage counter (date and account) to enforce fair-use limits. If you choose to save the photo to your sighting, it is stored as a sighting photo (see above).</td></tr>
+          <tr><td>Purchases</td><td>Your subscription or purchase status (e.g. whether you have Shooal Pro), managed through Apple and our subscription provider. We never see your payment details — Apple handles all payments.</td></tr>
           <tr><td>Onboarding survey</td><td>Optional answers to how you heard about Shooal, your age range, and your gender. You may skip all of these.</td></tr>
           <tr><td>Usage analytics</td><td>Anonymous, aggregated product events (e.g. "logged a species", "opened the leaderboard") and basic device/app information, used to understand how Shooal is used and to improve it.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>We do <strong>not</strong> collect your precise location, your photos, your contacts, or any advertising identifier (IDFA). We do not track you across other companies' apps or websites.</p>
+    <p>We do <strong>not</strong> collect your precise location, your contacts, or any advertising identifier (IDFA). Photos are only processed when you actively choose to scan or add them — we never access your photo library in the background. We do not track you across other companies' apps or websites.</p>
   </section>
 
   <section id="use">
     <h2 class="section-title"><span class="num">03</span>How we use your data &amp; why</h2>
     <ul class="body">
-      <li><strong>To run the service</strong> — sign you in, save your collection, sync it across your devices, and show the leaderboard. <em>Legal basis: performance of our agreement with you.</em></li>
+      <li><strong>To run the service</strong> — sign you in, save your collection and photos, sync them across your devices, and show the leaderboard. <em>Legal basis: performance of our agreement with you.</em></li>
       <li><strong>To send your sign-in code</strong> — a transactional email containing your one-time login code. <em>Legal basis: performance of our agreement with you.</em></li>
+      <li><strong>To identify species from your photos</strong> — when you use Shooal ID, your photo is analysed by our AI provider solely to generate the identification result. <em>Legal basis: performance of our agreement with you (you actively request each scan).</em></li>
+      <li><strong>To manage your subscription</strong> — verify your Shooal Pro status so paid features work across your devices. <em>Legal basis: performance of our agreement with you.</em></li>
       <li><strong>To improve Shooal</strong> — understand which features are used and where people get stuck, using analytics. <em>Legal basis: your consent (you can opt out at any time) / legitimate interest in improving the product.</em></li>
       <li><strong>To understand our audience</strong> — the optional survey answers help us learn who uses Shooal. <em>Legal basis: your consent (these questions are optional).</em></li>
     </ul>
@@ -264,10 +270,12 @@
       <table>
         <thead><tr><th>Provider</th><th>Purpose</th></tr></thead>
         <tbody>
-          <tr><td>Supabase</td><td>Authentication, database, and hosting for your account and content.</td></tr>
+          <tr><td>Supabase</td><td>Authentication, database, file storage (your sighting photos), and hosting for your account and content.</td></tr>
+          <tr><td>Anthropic</td><td>AI analysis of the photos you submit to Shooal ID, solely to identify the species in the photo.</td></tr>
+          <tr><td>RevenueCat</td><td>Managing your subscription and purchase status (no payment details).</td></tr>
           <tr><td>Resend</td><td>Sending your sign-in code emails.</td></tr>
           <tr><td>PostHog (EU)</td><td>Product analytics, hosted in the European Union.</td></tr>
-          <tr><td>Apple</td><td>Sign in with Apple, and standard App Store delivery.</td></tr>
+          <tr><td>Apple</td><td>Sign in with Apple, payments, and standard App Store delivery.</td></tr>
         </tbody>
       </table>
     </div>
@@ -276,19 +284,20 @@
 
   <section id="transfers">
     <h2 class="section-title"><span class="num">05</span>Where your data is stored</h2>
-    <p>We aim to keep personal data within the European Union where possible. Your account and content are stored in our database hosted in the European Union (Ireland), and our analytics provider (PostHog) is hosted in the European Union. Some providers — such as our email-delivery service and Sign in with Apple — may process limited data outside the EU; where that happens, it is protected by appropriate safeguards such as the EU Standard Contractual Clauses.</p>
+    <p>We aim to keep personal data within the European Union where possible. Your account, content, and sighting photos are stored in our database and file storage hosted in the European Union (Ireland), and our analytics provider (PostHog) is hosted in the European Union. Some providers — such as our AI provider (Anthropic), our subscription provider (RevenueCat), our email-delivery service, and Sign in with Apple — may process limited data in the United States or elsewhere outside the EU; where that happens, it is protected by appropriate safeguards such as the EU Standard Contractual Clauses.</p>
   </section>
 
   <section id="retention">
     <h2 class="section-title"><span class="num">06</span>How long we keep it</h2>
-    <p>We keep your account and content for as long as your account exists. When you delete your account, your account and all associated data (profile, sightings, favourites, journeys, species requests, and survey answers) are permanently removed from our database. Analytics events are retained in aggregate and are not used to re-identify you after deletion.</p>
+    <p>We keep your account and content for as long as your account exists. Photos you submit to Shooal ID are processed to generate the identification and are not retained by us afterwards; only a scan-usage counter (date and account) is kept for fair-use limits. When you delete your account, your account and all associated data (profile, sightings, sighting photos, favourites, journeys, species requests, scan-usage records, and survey answers) are permanently removed from our database and file storage. Analytics events are retained in aggregate and are not used to re-identify you after deletion.</p>
   </section>
 
   <section id="rights">
     <h2 class="section-title"><span class="num">07</span>Your rights</h2>
     <p>Under the GDPR you have the right to access, correct, delete, restrict, or object to the processing of your personal data, and the right to data portability. Specifically with Shooal:</p>
     <ul class="body">
-      <li><strong>Delete everything</strong> — open <em>Settings → Delete account</em> in the app to permanently erase your account and all its data.</li>
+      <li><strong>Delete everything</strong> — open <em>Settings → Delete account</em> in the app to permanently erase your account and all its data, including your photos.</li>
+      <li><strong>Remove individual photos</strong> — you can replace or remove the photo on any sighting at any time from inside the app.</li>
       <li><strong>Turn off analytics</strong> — toggle <em>Share usage analytics</em> off in <em>Settings → Privacy</em>.</li>
       <li><strong>Access or correct your data</strong> — email us at <a href="mailto:jiddewiegertjes@gmail.com">jiddewiegertjes@gmail.com</a>.</li>
       <li><strong>Withdraw consent</strong> — where we rely on consent (analytics, survey answers), you can withdraw it at any time without affecting earlier processing.</li>
@@ -302,7 +311,7 @@
 
   <section id="security">
     <h2 class="section-title"><span class="num">09</span>Security</h2>
-    <p>Access to your data is protected by authentication and database-level security rules, so each account can only read and write its own data. No method of transmission or storage is ever completely secure, but we take reasonable measures to protect your information.</p>
+    <p>Access to your data is protected by authentication and database-level security rules, so each account can only read and write its own data — including your photos, which are stored in a private folder only your account can access. No method of transmission or storage is ever completely secure, but we take reasonable measures to protect your information.</p>
   </section>
 
   <section id="changes">
